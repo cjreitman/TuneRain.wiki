@@ -16,5 +16,5 @@ WaveCloud, a SoundCloud clone, is a social media application that allows users t
 ## 5. Dashboard and Profile (04/22/2019, 1 day)
 - Users have a public profile of their own songs
 ## 6. Song Index (04/23/2019, 1 day)
-Users can view a list of songs that have been uploaded to the site on the home page
+- Users can view a list of songs that have been uploaded to the site on the home page
 ## 7. Production README (04/24/2019, 0.5 days)
