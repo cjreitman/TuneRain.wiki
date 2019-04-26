@@ -9,7 +9,7 @@ WaveCloud, a SoundCloud clone, is a social media application that allows users t
 ## 3. Song CRUD (Create, Read, Update, Delete) (04/19/2019, 2 days)
 - Logged in users can create songs
 - Users can view a list of songs
-- Logged in users can edit existing songs
+- Logged in users can delete songs that they've uploaded
 ## 4. Player (04/21/2019, 2 days)
 - Users can listen to songs and pause songs while navigating around the site
 - Users can pause and un-pause the same song and the song picks up where it left off
